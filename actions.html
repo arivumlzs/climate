@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoAction - Take Action | SDG 13 Climate Action</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="brand">🍃 EcoAction</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="learn.html">Learn</a></li>
+        <li><a href="actions.html" class="active">Take Action</a></li>
+        <li><a href="resources.html">Resources</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Be Part of the Change</h1>
+          <p>Individual actions may seem small, but together they create a big impact for a healthier planet.</p>
+        </div>
+        <div class="hero-image-wrapper">
+          <img src="https://i.pinimg.com/1200x/f3/e0/c0/f3e0c05fc07304259632791d73f36e0a.jpg" alt="Community members planting trees, recycling, and cycling" class="hero-image">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <h2 class="section-title">Sustainable Habits</h2>
+        <div class="grid-3" style="margin-bottom: 16px;">
+          <div class="card card-center">
+            <div class="card-icon">💡</div>
+            <h3>Save Energy</h3>
+            <p>Switch off unused lights and appliances.</p>
+          </div>
+          <div class="card card-center">
+            <div class="card-icon">♻️</div>
+            <h3>Reduce Waste</h3>
+            <p>Reuse items and recycle correctly.</p>
+          </div>
+          <div class="card card-center">
+            <div class="card-icon">🚲</div>
+            <h3>Sustainable Transport</h3>
+            <p>Walk, cycle, or use public transport when possible.</p>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="card card-center">
+            <div class="card-icon">🌱</div>
+            <h3>Protect Nature</h3>
+            <p>Join tree-planting and conservation activities.</p>
+          </div>
+          <div class="card card-center">
+            <div class="card-icon">🛍️</div>
+            <h3>Responsible Shopping</h3>
+            <p>Choose reusable products and avoid unnecessary purchases.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="checklist-card">
+          <div class="checklist-header">
+            <span style="font-size: 1.3rem;">📋</span>
+            <h3 style="margin-bottom: 0;">Climate Action Checklist</h3>
+          </div>
+          <ul class="checklist-items">
+            <li><label><input type="checkbox"> Use a reusable bottle</label></li>
+            <li><label><input type="checkbox"> Avoid unnecessary plastic</label></li>
+            <li><label><input type="checkbox"> Save electricity</label></li>
+            <li><label><input type="checkbox"> Walk or cycle for short journeys</label></li>
+          </ul>
+          <div id="progress-text" class="checklist-progress">0 of 4 completed</div>
+        </div>
+
+        <div class="card quiz-banner-card">
+          <div style="display: flex; gap: 14px; align-items: center;">
+            <div style="font-size: 1.8rem; background: #e5ece8; border-radius: 6px; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">❓</div>
+            <div>
+              <h3>Climate Quiz</h3>
+              <p>Test your knowledge about climate change and see how much you know!</p>
+            </div>
+          </div>
+          <button type="button" id="quiz-btn" class="btn btn-primary">Start Quiz →</button>
+        </div>
+
+        <!-- Interactive Quiz Modal -->
+        <div id="quiz-modal" class="modal-overlay" style="display: none;">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h3 id="quiz-title">SDG 13 Climate Quiz</h3>
+              <button type="button" id="close-quiz-btn" class="close-btn">&times;</button>
+            </div>
+            <div id="quiz-body">
+              <p id="quiz-question" class="quiz-q-text"></p>
+              <div id="quiz-options" class="quiz-options-container"></div>
+            </div>
+            <div class="modal-footer">
+              <span id="quiz-progress-indicator">Question 1 of 3</span>
+              <button type="button" id="next-quiz-btn" class="btn btn-primary" style="display: none;">Next →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="banner-cta" style="margin-top: 10px;">
+          <h2>Every Action Counts.</h2>
+          <p>Choose one habit today and be part of the solution.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">🍃 EcoAction</div>
+          <p class="footer-desc">Raising awareness and inspiring everyday action in support of UN Sustainable Development Goal 13: Climate Action.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="actions.html">Take Action</a></li>
+            <li><a href="resources.html">Resources</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <ul class="social-links">
+            <li><a href="https://www.facebook.com/SustDev" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/unitednations" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://x.com/UNFCCC" target="_blank" rel="noopener">Twitter / X</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="student-info">Created by: Arivalagan | Student ID: 2507-1616 | Course: Diploma in Digital Creative Content</span>
+        <div class="footer-legal">
+          <a href="https://www.un.org/sustainabledevelopment/climate-change/" target="_blank" rel="noopener">UN SDG 13 Official</a>
+          <a href="resources.html">References</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+    
+
+
+
+
+            
